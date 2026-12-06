@@ -14,7 +14,7 @@
     "body-parser": "1.19.1",
     "cors": "2.8.5",
     "express": "4.17.2",
-    "mongoose": "6.1.8",
+    "mongoose": "6.13.13",
     "shortid": "2.2.16",
     "socket.io": "4.4.1"
   },
